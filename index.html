@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jose Luis Vela — Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-content">
+            <div class="logo">
+                <span class="logo-bracket">[</span>
+                <span class="logo-text">JLV</span>
+                <span class="logo-bracket">]</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-link active" data-section="inicio">01</a></li>
+                <li><a href="#trabajo" class="nav-link" data-section="trabajo">02</a></li>
+                <li><a href="#produccion" class="nav-link" data-section="produccion">03</a></li>
+                <li><a href="#experiencia" class="nav-link" data-section="experiencia">04</a></li>
+                <li><a href="#skills" class="nav-link" data-section="skills">05</a></li>
+                <li><a href="#contacto" class="nav-link" data-section="contacto">06</a></li>
+            </ul>
+        </div>
+        <div class="sidebar-footer">
+            <a href="mailto:jlvela94@gmail.com" class="contact-icon" title="Email">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="M22 6L12 13L2 6"/>
+                </svg>
+            </a>
+            <a href="https://github.com/JVelab" target="_blank" class="contact-icon" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                </svg>
+            </a>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section id="inicio" class="section hero">
+            <div class="hero-grid">
+                <div class="hero-text">
+                    <div class="hero-label">Full Stack Developer</div>
+                    <h1 class="hero-name">
+                        <span class="name-line">Jose Luis</span>
+                        <span class="name-line accent">Vela</span>
+                    </h1>
+                    <div class="hero-location">
+                        <span class="location-dot"></span>
+                        Sevilla, Spain
+                    </div>
+                    <p class="hero-description">
+                        Desarrollador Full Stack con stack completo en producción: React/Next.js en front-end, 
+                        Flask/Python en back-end y PostgreSQL como base de datos.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#trabajo" class="btn-primary">
+                            <span>Ver proyectos</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </a>
+                        <a href="#contacto" class="btn-secondary">Contacto</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="avatar-container">
+                        <div class="avatar-frame">
+                            <img src="assets/images/avatar.jfif" alt="Jose Luis Vela" class="avatar-image">
+                        </div>
+                        <div class="avatar-decoration"></div>
+                    </div>
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        Disponible para proyectos
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section id="trabajo" class="section work">
+            <div class="section-header">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Últimos proyectos</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image-container">
+                        <img src="assets/images/aim trainer.webp" alt="Aim Trainer Game" class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/JVelab/aim-trainer-web" target="_blank" class="project-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                    <polyline points="15 3 21 3 21 9"/>
+                                    <line x1="10" y1="14" x2="21" y2="3"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Gaming</span>
+                        <h3 class="project-title">Aim Trainer</h3>
+                        <p class="project-description">Entrenador de puntería interactivo con métricas en tiempo real y múltiples modos de juego.</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Next.js</span>
+                            <span>TypeScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image-container">
+                        <img src="assets/images/minesweeper.webp" alt="Minesweeper Game" class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/JVelab/aim-trainer-web" target="_blank" class="project-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                    <polyline points="15 3 21 3 21 9"/>
+                                    <line x1="10" y1="14" x2="21" y2="3"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Game</span>
+                        <h3 class="project-title">Minesweeper</h3>
+                        <p class="project-description">Versión moderna del clásico buscaminas con interfaz intuitiva.</p>
+                        <div class="project-tags">
+                            <span>Rust</span>
+                            <span>Yew</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image-container">
+                        <img src="assets/images/minesweeper CLI.webp" alt="Minesweeper CLI" class="project-image">
+                        <div class="project-overlay">
+                            <a href="https://github.com/JVelab/rust-minesweeper-CLI" target="_blank" class="project-link">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                    <polyline points="15 3 21 3 21 9"/>
+                                    <line x1="10" y1="14" x2="21" y2="3"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">CLI Tool</span>
+                        <h3 class="project-title">Minesweeper CLI</h3>
+                        <p class="project-description">Implementación de buscaminas por línea de comandos con Rust.</p>
+                        <div class="project-tags">
+                            <span>Rust</span>
+                            <span>CLI</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="produccion" class="section produccion">
+            <div class="section-header">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Producción</h2>
+            </div>
+            <div class="featured-project">
+                <div class="featured-project-header">
+                    <div>
+                        <span class="project-category">SaaS Gaming Platform</span>
+                        <h3 class="featured-project-title">Challeng3.me</h3>
+                    </div>
+                    <a href="https://challeng3-me.onrender.com" target="_blank" rel="noopener" class="featured-project-link">
+                        <span>Ver proyecto</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                            <polyline points="15 3 21 3 21 9"/>
+                            <line x1="10" y1="14" x2="21" y2="3"/>
+                        </svg>
+                    </a>
+                </div>
+                <p class="featured-project-description">
+                    Plataforma SaaS de gaming con stack completo desarrollado en solitario. 
+                    Sistema de autenticación JWT con roles usuario/admin, integración con Google Maps para geolocalización 
+                    de partidas, Cloudinary para gestión de assets y APIs de plataformas de juego externas.
+                </p>
+                <div class="featured-project-stack">
+                    <div class="stack-group">
+                        <span class="stack-label">Frontend</span>
+                        <span>React + Next.js</span>
+                    </div>
+                    <div class="stack-group">
+                        <span class="stack-label">Backend</span>
+                        <span>Flask + SQLAlchemy</span>
+                    </div>
+                    <div class="stack-group">
+                        <span class="stack-label">Database</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <div class="stack-group">
+                        <span class="stack-label">Auth</span>
+                        <span>JWT + Roles</span>
+                    </div>
+                </div>
+                <div class="featured-project-metrics">
+                    <div class="metric">
+                        <span class="metric-value">&lt;200ms</span>
+                        <span class="metric-label">Tiempo de respuesta</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">3</span>
+                        <span class="metric-label">Servicios externos</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-value">6 semanas</span>
+                        <span class="metric-label">Desarrollo</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia" class="section experience">
+            <div class="section-header">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Experiencia</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-title">Project Manager</h3>
+                                <span class="timeline-company">Piscinas Vela</span>
+                            </div>
+                            <span class="timeline-date">Feb 2020 — Oct 2024</span>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>Gestioné hasta 10 proyectos simultáneos/año con presupuestos de 30.000 € a 150.000 €.</li>
+                            <li>Coordiné equipos de hasta 12 personas, negociando con proveedores.</li>
+                            <li>Implanté checklists digitales, reduciendo incidencias post-entrega en un 30%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-title">Music Producer & Mix Engineer</h3>
+                                <span class="timeline-company">Frenetik Beats</span>
+                            </div>
+                            <span class="timeline-date">2017 — Presente</span>
+                        </div>
+                        <ul class="timeline-description">
+                            <li>+200 producciones entregadas a clientes internacionales en remoto.</li>
+                            <li>Dominio de Pro Tools, Logic Pro y Ableton de forma autodidacta.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section skills">
+            <div class="section-header">
+                <span class="section-number">05</span>
+                <h2 class="section-title">Skills & Stack</h2>
+            </div>
+            <div class="skills-content">
+                <div class="skills-category">
+                    <h3 class="skills-category-title">Frontend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">JavaScript</div>
+                        <div class="skill-item">TypeScript</div>
+                        <div class="skill-item">React</div>
+                        <div class="skill-item">Next.js</div>
+                        <div class="skill-item">HTML5</div>
+                        <div class="skill-item">CSS3</div>
+                        <div class="skill-item">Tailwind</div>
+                        <div class="skill-item">Bootstrap</div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3 class="skills-category-title">Backend</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">Python</div>
+                        <div class="skill-item">Flask</div>
+                        <div class="skill-item">Node.js</div>
+                        <div class="skill-item">REST APIs</div>
+                        <div class="skill-item">JWT</div>
+                        <div class="skill-item">PostgreSQL</div>
+                        <div class="skill-item">MySQL</div>
+                        <div class="skill-item">MongoDB</div>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3 class="skills-category-title">Testing & DevOps</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">Selenium</div>
+                        <div class="skill-item">Appium</div>
+                        <div class="skill-item">TestNG</div>
+                        <div class="skill-item">JUnit</div>
+                        <div class="skill-item">Cucumber</div>
+                        <div class="skill-item">Behave</div>
+                        <div class="skill-item">Docker</div>
+                        <div class="skill-item">GitHub</div>
+                        <div class="skill-item">Render</div>
+                    </div>
+                </div>
+            </div>
+            <div class="formation">
+                <h3 class="formation-title">Formación</h3>
+                <div class="formation-list">
+                    <div class="formation-item">
+                        <span class="formation-year">2025</span>
+                        <span class="formation-name">Full Stack Developer Bootcamp — 4Geeks Academy</span>
+                    </div>
+                    <div class="formation-item">
+                        <span class="formation-year">2025</span>
+                        <span class="formation-name">Appium Mobile Automation Testing — Udemy</span>
+                    </div>
+                    <div class="formation-item">
+                        <span class="formation-year">2025</span>
+                        <span class="formation-name">Workflows con IA & Desarrollo con IA — BIG School</span>
+                    </div>
+                    <div class="formation-item">
+                        <span class="formation-year">2013</span>
+                        <span class="formation-name">FP Técnico en Sistemas Microinformáticos y Redes — IES Heliche</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="section contact">
+            <div class="section-header">
+                <span class="section-number">06</span>
+                <h2 class="section-title">Contacto</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-text">
+                    <h3 class="contact-heading">¿Tienes un proyecto en mente?</h3>
+                    <p class="contact-description">Estoy disponible para proyectos freelance y oportunidades full-time. No dudes en contactarme.</p>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:jlvela94@gmail.com" class="contact-link-item">
+                        <span class="contact-link-label">Email</span>
+                        <span class="contact-link-value">jlvela94@gmail.com</span>
+                    </a>
+                    <a href="tel:+34634270568" class="contact-link-item">
+                        <span class="contact-link-label">Teléfono</span>
+                        <span class="contact-link-value">+34 634 270 568</span>
+                    </a>
+                    <a href="https://github.com/JVelab" target="_blank" class="contact-link-item">
+                        <span class="contact-link-label">GitHub</span>
+                        <span class="contact-link-value">github.com/JVelab</span>
+                    </a>
+                </div>
+                <div class="contact-availability">
+                    <span class="availability-indicator"></span>
+                    <span>Disponible para proyectos remoto</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
